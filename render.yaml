@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: rinao-reread
+    runtime: node
+    plan: free
+    branch: main
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    autoDeploy: true
